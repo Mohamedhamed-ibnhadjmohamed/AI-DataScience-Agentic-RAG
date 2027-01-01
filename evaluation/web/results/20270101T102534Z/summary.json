@@ -1,0 +1,470 @@
+{
+  "run_id": "20270101T102534Z",
+  "config": {
+    "run_id": "20270101T102534Z",
+    "run_started_at_utc": "2027-01-01T10:25:34.590859Z",
+    "tool_name": "web_search",
+    "tool_function": "src.tools.web_tool.run_web_search",
+    "langchain_tool_invoke_tested": true,
+    "max_results_per_case": 5,
+    "runs_per_case": 1,
+    "execution_mode": "sequential",
+    "network_sleep_seconds_between_network_cases": 3.0,
+    "retry_policy_note": "Aucun retry manuel ajouté; seuls les retries internes existants du WebSearchService sont comptabilisés.",
+    "backend_changed_for_benchmark": false,
+    "ddgs_timeout_seconds_default": 10.0,
+    "ddgs_timeout_seconds_max": 30.0,
+    "service_default_max_results": 5,
+    "notes": [
+      "Les cas E3/E4 sont des validations locales sans réseau.",
+      "Les contenus Web sont non fiables et non vérifiés automatiquement.",
+      "Les résultats peuvent varier entre exécutions (dépendance fournisseur/réseau)."
+    ],
+    "versions": {
+      "python": "3.13.14",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "ddgs": "9.16.3",
+      "langchain": "1.7.1",
+      "langchain_core": "1.9.8",
+      "pandas": "3.1.2",
+      "matplotlib": "3.10.1"
+    },
+    "run_ended_at_utc": "2027-01-01T10:27:03.777753Z",
+    "run_duration_s": 89.186894,
+    "network_cases_count": 18,
+    "local_validation_cases_count": 2
+  },
+  "global_network": {
+    "n_cases": 18,
+    "n_success": 13,
+    "n_no_results": 5,
+    "n_technical_error": 0,
+    "n_not_executed": 0,
+    "retrieval_rate": 0.722222,
+    "technical_error_rate": 0.0,
+    "no_results_rate": 0.277778,
+    "latency_execution_time_s": {
+      "count": 18,
+      "mean": 1.726333,
+      "median": 1.980152,
+      "min": 0.439907,
+      "max": 2.33346,
+      "p95": 2.233114
+    },
+    "network_time_s": {
+      "count": 18,
+      "mean": 1.694696,
+      "median": 1.936406,
+      "min": 0.43865,
+      "max": 2.332808,
+      "p95": 2.231586
+    },
+    "processing_time_s": {
+      "count": 18,
+      "mean": 0.031468,
+      "median": 0.001241,
+      "min": 6.6e-05,
+      "max": 0.546476,
+      "p95": 0.085691
+    },
+    "latency_by_category": {
+      "A": {
+        "n": 4,
+        "execution_time_s": {
+          "count": 4,
+          "mean": 1.937707,
+          "median": 1.910849,
+          "min": 1.727625,
+          "max": 2.201505,
+          "p95": 2.169177
+        }
+      },
+      "B": {
+        "n": 4,
+        "execution_time_s": {
+          "count": 4,
+          "mean": 2.057521,
+          "median": 2.057345,
+          "min": 1.899989,
+          "max": 2.215406,
+          "p95": 2.197282
+        }
+      },
+      "C": {
+        "n": 4,
+        "execution_time_s": {
+          "count": 4,
+          "mean": 2.149274,
+          "median": 2.144658,
+          "min": 1.974322,
+          "max": 2.33346,
+          "p95": 2.306577
+        }
+      },
+      "D": {
+        "n": 4,
+        "execution_time_s": {
+          "count": 4,
+          "mean": 0.748228,
+          "median": 0.667546,
+          "min": 0.439907,
+          "max": 1.217912,
+          "p95": 1.14617
+        }
+      },
+      "E": {
+        "n": 2,
+        "execution_time_s": {
+          "count": 2,
+          "mean": 1.751539,
+          "median": 1.751539,
+          "min": 1.356916,
+          "max": 2.146162,
+          "p95": 2.1067
+        }
+      }
+    },
+    "total_search_calls": 18,
+    "total_attempts": 18,
+    "total_retries": 0,
+    "timeout_count": 0,
+    "rate_limit_count": 0,
+    "provider_error_count": 0
+  },
+  "global_local_validation": {
+    "n_cases": 2,
+    "cases": [
+      {
+        "query_id": "E3",
+        "status": "empty_query",
+        "search_calls": 0,
+        "attempts": 0,
+        "retry_count": 0,
+        "network_time_s": 0.0,
+        "processing_time_s": 0.0,
+        "error_type": "EmptyQuery"
+      },
+      {
+        "query_id": "E4",
+        "status": "invalid_query",
+        "search_calls": 0,
+        "attempts": 0,
+        "retry_count": 0,
+        "network_time_s": 0.0,
+        "processing_time_s": 0.0,
+        "error_type": "InvalidSearchType"
+      }
+    ]
+  },
+  "llm_cost": {
+    "llm_calls_total": 0,
+    "input_tokens_total": 0,
+    "output_tokens_total": 0,
+    "note": "Le Web Tool n'appelle pas de LLM; ces métriques doivent rester à 0."
+  },
+  "relevance_lexical": {
+    "global": {
+      "count": 13,
+      "mean": 0.635077,
+      "median": 0.65,
+      "min": 0.146,
+      "max": 0.9,
+      "p95": 0.8736
+    },
+    "by_category": {
+      "A": {
+        "count": 4,
+        "mean": 0.677,
+        "median": 0.654,
+        "min": 0.6,
+        "max": 0.8,
+        "p95": 0.782
+      },
+      "B": {
+        "count": 3,
+        "mean": 0.852667,
+        "median": 0.856,
+        "min": 0.802,
+        "max": 0.9,
+        "p95": 0.8956
+      },
+      "C": {
+        "count": 1,
+        "mean": 0.56,
+        "median": 0.56,
+        "min": 0.56,
+        "max": 0.56,
+        "p95": 0.56
+      },
+      "D": {
+        "count": 4,
+        "mean": 0.571,
+        "median": 0.585,
+        "min": 0.434,
+        "max": 0.68,
+        "p95": 0.6755
+      },
+      "E": {
+        "count": 1,
+        "mean": 0.146,
+        "median": 0.146,
+        "min": 0.146,
+        "max": 0.146,
+        "p95": 0.146
+      }
+    },
+    "note": "Score lexical basé sur le recouvrement de tokens de la requête; ce n'est pas une mesure sémantique ni une mesure de vérité."
+  },
+  "sources": {
+    "total_results": 65,
+    "unique_domains_count": 43,
+    "unique_domains": [
+      "aclanthology.org",
+      "airbyte.com",
+      "amphisciences.ouest-france.fr",
+      "arxiv.org",
+      "asistdl.onlinelibrary.wiley.com",
+      "cacm.acm.org",
+      "developers.google.com",
+      "dl.acm.org",
+      "docs.langchain.com",
+      "econpapers.repec.org",
+      "en.wikipedia.org",
+      "finance.yahoo.com",
+      "home.cs.colorado.edu",
+      "homes.cs.washington.edu",
+      "link.springer.com",
+      "markets.businessinsider.com",
+      "pdfs.semanticscholar.org",
+      "pll.harvard.edu",
+      "proceedings.neurips.cc",
+      "reference.langchain.com",
+      "research.google",
+      "sports.yahoo.com",
+      "tech.yahoo.com",
+      "towardsdatascience.com",
+      "www.analyticsinsight.net",
+      "www.bleepingcomputer.com",
+      "www.cnbc.com",
+      "www.coursera.org",
+      "www.educba.com",
+      "www.forbes.com",
+      "www.geeksforgeeks.org",
+      "www.ibm.com",
+      "www.kdnuggets.com",
+      "www.langchain.com",
+      "www.mdpi.com",
+      "www.msn.com",
+      "www.nature.com",
+      "www.newswise.com",
+      "www.researchgate.net",
+      "www.sciencedirect.com",
+      "www.semanticscholar.org",
+      "www.wyomingnews.com",
+      "www.yahoo.com"
+    ],
+    "source_type_distribution": {
+      "encyclopedia": 2,
+      "unknown": 59,
+      "scientific_repository": 4
+    },
+    "results_with_snippets": 65,
+    "results_with_snippets_ratio": 1.0,
+    "results_with_dates": 20,
+    "results_with_dates_ratio": 0.307692,
+    "reference_domain_presence_B_C": {
+      "B": [
+        {
+          "query_id": "B1",
+          "reference_domains_expected": [
+            "cs.washington.edu",
+            "dl.acm.org",
+            "scholar.google.com",
+            "arxiv.org"
+          ],
+          "has_reference_domain_match": true,
+          "matched_domains": [
+            "dl.acm.org",
+            "homes.cs.washington.edu"
+          ],
+          "returned_domains": [
+            "cacm.acm.org",
+            "dl.acm.org",
+            "homes.cs.washington.edu",
+            "pdfs.semanticscholar.org",
+            "www.kdnuggets.com"
+          ]
+        },
+        {
+          "query_id": "B2",
+          "reference_domains_expected": [
+            "arxiv.org",
+            "papers.nips.cc",
+            "proceedings.neurips.cc",
+            "dl.acm.org",
+            "scholar.google.com"
+          ],
+          "has_reference_domain_match": true,
+          "matched_domains": [
+            "arxiv.org",
+            "proceedings.neurips.cc"
+          ],
+          "returned_domains": [
+            "arxiv.org",
+            "en.wikipedia.org",
+            "proceedings.neurips.cc",
+            "research.google"
+          ]
+        },
+        {
+          "query_id": "B3",
+          "reference_domains_expected": [
+            "arxiv.org",
+            "researchgate.net",
+            "scholar.google.com"
+          ],
+          "has_reference_domain_match": false,
+          "matched_domains": [],
+          "returned_domains": []
+        },
+        {
+          "query_id": "B4",
+          "reference_domains_expected": [
+            "arxiv.org",
+            "aclanthology.org",
+            "scholar.google.com",
+            "research.google"
+          ],
+          "has_reference_domain_match": true,
+          "matched_domains": [
+            "aclanthology.org",
+            "arxiv.org",
+            "research.google"
+          ],
+          "returned_domains": [
+            "aclanthology.org",
+            "arxiv.org",
+            "research.google",
+            "www.semanticscholar.org"
+          ]
+        }
+      ],
+      "C": [
+        {
+          "query_id": "C1",
+          "reference_domains_expected": [
+            "pytorch.org",
+            "docs.pytorch.org"
+          ],
+          "has_reference_domain_match": false,
+          "matched_domains": [],
+          "returned_domains": []
+        },
+        {
+          "query_id": "C2",
+          "reference_domains_expected": [
+            "scikit-learn.org"
+          ],
+          "has_reference_domain_match": false,
+          "matched_domains": [],
+          "returned_domains": []
+        },
+        {
+          "query_id": "C3",
+          "reference_domains_expected": [
+            "langchain-ai.github.io",
+            "docs.langchain.com",
+            "python.langchain.com"
+          ],
+          "has_reference_domain_match": true,
+          "matched_domains": [
+            "docs.langchain.com"
+          ],
+          "returned_domains": [
+            "docs.langchain.com",
+            "reference.langchain.com",
+            "www.langchain.com"
+          ]
+        },
+        {
+          "query_id": "C4",
+          "reference_domains_expected": [
+            "docs.trychroma.com",
+            "trychroma.com"
+          ],
+          "has_reference_domain_match": false,
+          "matched_domains": [],
+          "returned_domains": []
+        }
+      ]
+    }
+  },
+  "news_dates": {
+    "run_reference_time_utc": "2027-01-01T10:25:34.590859Z",
+    "per_case": [
+      {
+        "query_id": "D1",
+        "num_results": 5,
+        "results_with_dates": 5,
+        "dates_interpretable": 5,
+        "dates_future_or_incoherent": 0,
+        "dates_within_30_days": 5,
+        "proportion_within_30_days_over_dated": 1.0,
+        "min_age_days": 5.372,
+        "max_age_days": 13.121
+      },
+      {
+        "query_id": "D2",
+        "num_results": 5,
+        "results_with_dates": 5,
+        "dates_interpretable": 3,
+        "dates_future_or_incoherent": 0,
+        "dates_within_30_days": 0,
+        "proportion_within_30_days_over_dated": 0.0,
+        "min_age_days": 43.476,
+        "max_age_days": 1309.476
+      },
+      {
+        "query_id": "D3",
+        "num_results": 5,
+        "results_with_dates": 5,
+        "dates_interpretable": 5,
+        "dates_future_or_incoherent": 0,
+        "dates_within_30_days": 2,
+        "proportion_within_30_days_over_dated": 0.4,
+        "min_age_days": 10.999,
+        "max_age_days": 261.476
+      },
+      {
+        "query_id": "D4",
+        "num_results": 5,
+        "results_with_dates": 5,
+        "dates_interpretable": 5,
+        "dates_future_or_incoherent": 0,
+        "dates_within_30_days": 0,
+        "proportion_within_30_days_over_dated": 0.0,
+        "min_age_days": 364.999,
+        "max_age_days": 729.999
+      }
+    ],
+    "global": {
+      "num_results": 20,
+      "results_with_dates": 20,
+      "dates_interpretable": 18,
+      "dates_future_or_incoherent": 0,
+      "dates_within_30_days": 7,
+      "proportion_within_30_days_over_dated": 0.35
+    },
+    "note": "Dates fournies par le moteur/fournisseur; non vérifiées indépendamment. La date de récupération n'est pas la date de publication."
+  },
+  "figures": [
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\01_latency_per_query.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\02_mean_latency_by_category.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\03_network_status_distribution.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\04_results_count_per_query.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\05_mean_lexical_relevance_by_category.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\06_source_type_distribution.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\07_news_date_availability.png",
+    "D:\\Projets\\AI-DataScience-Agentic-RAG\\evaluation\\web\\results\\20270101T102534Z\\figures\\08_raw_invalid_duplicate_returned.png"
+  ]
+}

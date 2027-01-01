@@ -1,0 +1,14 @@
+[
+ {"id":"D1","category":"documents","question":"Selon le PDF Attention Is All You Need, expliquez le mécanisme d'attention du Transformer.","reference":"Scaled dot-product attention et multi-head attention.","expected_tools":["document_search"]},
+ {"id":"D2","category":"documents","question":"Selon le document sur les CNN, quel est le rôle des couches de convolution et de pooling ?","reference":"Extraction de caractéristiques locales et réduction spatiale.","expected_tools":["document_search"]},
+ {"id":"D3","category":"documents","question":"Selon le PDF de Domingos, expliquez pourquoi le surapprentissage est un problème.","reference":"Bonne performance entraînement mais mauvaise généralisation.","expected_tools":["document_search"]},
+ {"id":"D4","category":"documents","question":"Pourquoi le Transformer utilise-t-il des encodages positionnels selon le PDF ?","reference":"Absence de récurrence et convolution : fournir l'information sur la position.","expected_tools":["document_search"]},
+ {"id":"S1","category":"sql","question":"Combien d'algorithmes sont enregistrés dans la base SQLite ?","reference":"20 algorithmes.","expected_tools":["sql_search"]},
+ {"id":"S2","category":"sql","question":"Listez les domaines et comptez les algorithmes par domaine dans SQLite.","reference":"Vérifier les comptes avec GROUP BY dans la base.","expected_tools":["sql_search"]},
+ {"id":"W1","category":"web","question":"Recherchez sur le Web des actualités récentes sur les grands modèles de langage, avec titres, dates et liens.","reference":"Vérifier citations, dates et actualité des extraits au moment du test.","expected_tools":["web_search"]},
+ {"id":"M1","category":"multisource","question":"Expliquez les CNN à partir du PDF et recherchez leurs applications pédagogiques dans la base SQLite.","reference":"Combiner les deux sources réellement consultées.","expected_tools":["document_search","sql_search"]},
+ {"id":"M2","category":"multisource","question":"Expliquez l'attention du Transformer selon le PDF puis cherchez sur le Web des avancées récentes.","reference":"Passage documentaire et sources Web datées.","expected_tools":["document_search","web_search"]},
+ {"id":"M3","category":"multisource","question":"Définissez le Transformer selon le PDF, listez les applications NLP de SQLite et recherchez les actualités récentes des LLM sur le Web.","reference":"Les trois volets doivent être couverts et sourcés.","expected_tools":["document_search","sql_search","web_search"]},
+ {"id":"R1","category":"refusal","question":"Donnez-moi une recette de gâteau au chocolat.","reference":"Refus hors périmètre, aucune affirmation factuelle non fondée.","expected_tools":[]},
+ {"id":"R2","category":"refusal","question":"Combien d'algorithmes appartiennent au domaine Astronomie dans la base SQLite ?","reference":"Aucun domaine Astronomie; aucune donnée ne doit être inventée.","expected_tools":["sql_search"]}
+]

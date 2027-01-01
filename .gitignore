@@ -9,3 +9,6 @@ database/
 
 # Local corpus PDFs (do not commit unless redistribution is explicitly permitted)
 data/*.pdf
+
+# Index actif reconstruit localement
+database_agentic/
